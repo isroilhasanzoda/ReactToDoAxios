@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "image": "https://avatars.mds.yandex.net/i?id=70057ab3bd81186ddee81e63f8a18697f5f471ef-9854613-images-thumbs&n=13",
+      "modelPhone": "Apple 11 Pro Maxчч",
+      "title": "Lizards are a widespread group of squamate reptiles, with over 6,000 species, ranging across all continents except Antarctica",
+      "complete": false,
+      "id": "1"
+    },
+    {
+      "image": "https://avatars.mds.yandex.net/i?id=1fc3ef5d6e7ef6dabd6fc251b9644ec562b9e12c-5501746-images-thumbs&n=13",
+      "modelPhone": "Apple 17 Pro Max",
+      "title": "Lizards are a widespread group of squamate reptiles, with over 6,000 species, ranging across all continents except Antarctica",
+      "complete": false,
+      "id": "1"
+    },
+    {
+      "image": "https://avatars.mds.yandex.net/i?id=04b1b11394ec3ec26e0337e6656bf51f675f5639-10700023-images-thumbs&n=13",
+      "modelPhone": "Apple 13 Pro Max",
+      "title": "Lizards are a widespread group of squamate reptiles, with over 6,000 species, ranging across all continents except Antarctica",
+      "complete": false,
+      "id": "1"
+    }
+  ]
+}
